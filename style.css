@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E3DAD3;
+    color: #000000;
+    font-family: "Koh Santepheap", serif;
+    font-size: 23px;
+}
+
+nav {
+    background-color: #000000;
+    padding: 15px 25px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #E3DAD3;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.logo {
+    color: #E3DAD3;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container {
+    padding: 35px 7%;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-content img {
+    width: 600px;
+    height: auto;
+    margin-top: -200px;
+}
+
+.intro-box {
+    background-color: #D9CCC2;
+    padding: 40px;
+    flex: 1;
+    min-height: 200px;
+}
+
+.intro-box h1 {
+    font-family: "Koh Santepheap", serif;
+    font-size: 23px;
+    font-weight: normal;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    font-family: "Koh Santepheap", serif;
+    font-size: 32px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+h1 {
+    font-family: "Milonga", serif;
+    font-size: 140px;
+    font-weight: normal;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+p {
+    font-family: "Koh Santepheap", serif;
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.about-text {
+    background: #E3DAD3;
+    padding: 25px;
+    max-width: 450px;
+}
+
+.work-item {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 80px 0;
+}
+
+.work-item img {
+    width: 400px;
+    height: auto;
+}
+
+.work-item p {
+    max-width: 400px;
+}
+
+.resume-image {
+    width: 500px;
+    margin: auto;
+    box-shadow: 2px 3px 8px #aaa;
+}
+
+.contact-box {
+    background-color: #DED2C8;
+    padding: 40px;
+    width: 65%;
+    min-height: 180px;
+    margin: 35px auto;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .about-content,
+    .work-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+}
